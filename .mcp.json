@@ -1,0 +1,7 @@
+{
+  "windsor-search-ads": {
+    "type": "http",
+    "url": "https://mcp.windsor.ai/search_ads/",
+    "description": "Windsor.ai for Search Ads: Google Ads, Microsoft Ads (Bing Ads) and Yahoo! JAPAN Ads reports and changes"
+  }
+}
